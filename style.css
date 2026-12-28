@@ -1,14 +1,17 @@
-body{
-  background-color: lightblue;
-}
-h1 {
-	color: red;
-	text-align: center;
-}
-p{
-	color: green;
-	font-size: 20px;
-}
-	h2  {
-	color: blue;
-}
+* { box-sizing: border-box;}
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f9; color: #222; }
+header { background: #0b3d91; color: #fff; text-align: center; padding: 20px;}
+header h1 { margin: 0;}
+ nav { background: #07a66; display: flex; justfiy-content: center; gap: 10px; }
+ nav a { color: #fff; text-decoration: none; padding: 12px; }
+ nav a:hover { background: #ff9933;}
+
+ main { max-width: 1000px; margin: 20px auto; padding: 0 15;}
+
+.hero {background: #fff; padding: 30px; text-align: center; border-raduis: 8px;  margin-button: 20px;} 
+.btn { display: inline-block; background: #0b3d91; color: #fff; border: 0; padding: 10px 22px; border-radius: 5px; text-decoration: none; cursor: pointer; font-size: icrem;}
+.btn.alt{background: #ff9933;}
+
+.grid { display: grid
+
+	 
